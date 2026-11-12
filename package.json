@@ -10,12 +10,12 @@
     "pnpm": ">=9.0.0"
   },
   "scripts": {
-    "build:packages": "pnpm --filter @finessepay/shared build && pnpm --filter @finessepay/stellar build",
+    "build:packages": "node init && pnpm --filter @finessepay/shared build && pnpm --filter @finessepay/stellar build",
     "predev": "pnpm run build:packages",
-    "dev": "pnpm --parallel --filter @finessepay/shared --filter @finessepay/stellar --filter @finessepay/web --filter @finessepay/api dev",
-    "dev:web": "pnpm --filter @finessepay/web dev",
-    "dev:api": "pnpm --filter @finessepay/api dev",
-    "build": "pnpm run build:packages && pnpm --filter @finessepay/api build && pnpm --filter @finessepay/web build",
+    "dev": "node init && pnpm --parallel --filter @finessepay/shared --filter @finessepay/stellar --filter @finessepay/web --filter @finessepay/api dev",
+    "dev:web": "node init && pnpm --filter @finessepay/web dev",
+    "dev:api": "node init && pnpm --filter @finessepay/api dev",
+    "build": "node init && pnpm run build:packages && pnpm --filter @finessepay/api build && pnpm --filter @finessepay/web build",
     "lint": "eslint .",
     "test": "pnpm run build:packages && pnpm -r --if-present test",
     "typecheck": "pnpm run build:packages && pnpm -r --if-present typecheck",

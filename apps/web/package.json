@@ -2,11 +2,11 @@
   "name": "@finessepay/web",
   "version": "0.0.0",
   "private": true,
-  "description": "FinessePay web app — receive Stellar assets and convert to local fiat.",
+  "description": "FinessePay web app \u2014 receive Stellar assets and convert to local fiat.",
   "scripts": {
-    "dev": "next dev --port 3000",
-    "build": "next build",
-    "start": "next start --port 3000",
+    "dev": "node init && next dev --port 3000",
+    "build": "node init && next build",
+    "start": "node init && next start --port 3000",
     "clean": "rimraf .next",
     "lint": "eslint app --config ../../eslint.config.mjs",
     "typecheck": "tsc --noEmit"

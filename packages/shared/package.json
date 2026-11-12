@@ -12,10 +12,12 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "dev": "tsc -p tsconfig.json --watch --preserveWatchOutput",
-    "build": "tsc -p tsconfig.json",
+    "dev": "node init && tsc -p tsconfig.json --watch --preserveWatchOutput",
+    "build": "node init && tsc -p tsconfig.json",
     "clean": "rimraf dist",
     "lint": "eslint src --config ../../eslint.config.mjs",
     "test": "vitest run",
